@@ -7,7 +7,7 @@ This GitHub profile is where I store my projects, experiments, and practice code
 
 ## 🌱 Currently Learning
  Programming fundamentals  
- Linux & command-line tools  
+ Linux & command-line tools (I use debian-trixie, btw)  
  Git & GitHub basics  
  Exploring different languages and technologies  
 

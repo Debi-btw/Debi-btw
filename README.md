@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Debi 👋
+# Hi, I'm Amaia 👋
 
 I'm a beginner developer who is still learning and exploring the world of programming.  
 This GitHub profile is where I store my projects, experiments, and practice code as I improve my skills.
